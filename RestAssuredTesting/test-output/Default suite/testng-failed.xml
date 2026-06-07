@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="RestAssuredTesting.RestAssuredTesting.GetRequest">
+      <class name="RestAssuredTesting.RestAssuredTesting.PostRequest">
         <methods>
-          <include name="getBookingIds"/>
+          <include name="createBooking"/>
         </methods>
-      </class> <!-- RestAssuredTesting.RestAssuredTesting.GetRequest -->
+      </class> <!-- RestAssuredTesting.RestAssuredTesting.PostRequest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

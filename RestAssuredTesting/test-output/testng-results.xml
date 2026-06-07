@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-07T13:35:05 IST" name="Default suite" finished-at="2026-06-07T13:35:09 IST" duration-ms="3603">
+  <suite started-at="2026-06-07T17:25:34 IST" name="Default suite" finished-at="2026-06-07T17:25:39 IST" duration-ms="4688">
     <groups>
     </groups>
-    <test started-at="2026-06-07T13:35:05 IST" name="Default test" finished-at="2026-06-07T13:35:09 IST" duration-ms="3603">
-      <class name="RestAssuredTesting.RestAssuredTesting.GetRequest">
-        <test-method signature="getBookingIds()[pri:0, instance:RestAssuredTesting.RestAssuredTesting.GetRequest@7d8995e]" started-at="2026-06-07T13:35:05 IST" name="getBookingIds" finished-at="2026-06-07T13:35:09 IST" duration-ms="3569" status="PASS">
+    <test started-at="2026-06-07T17:25:34 IST" name="Default test" finished-at="2026-06-07T17:25:39 IST" duration-ms="4688">
+      <class name="RestAssuredTesting.RestAssuredTesting.PostRequest">
+        <test-method signature="createBooking()[pri:0, instance:RestAssuredTesting.RestAssuredTesting.PostRequest@7d8995e]" started-at="2026-06-07T17:25:34 IST" name="createBooking" finished-at="2026-06-07T17:25:39 IST" duration-ms="4638" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getBookingIds -->
-      </class> <!-- RestAssuredTesting.RestAssuredTesting.GetRequest -->
+        </test-method> <!-- createBooking -->
+      </class> <!-- RestAssuredTesting.RestAssuredTesting.PostRequest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
