@@ -4,13 +4,18 @@ import org.hamcrest.Matchers;
 import org.testng.annotations.Test;
 
 import static io.restassured.RestAssured.*;
+
 import io.restassured.http.ContentType;
 import net.minidev.json.JSONObject;
+import utilities.BaseTest;
 
-public class PostRequest {
+public class PostRequest extends BaseTest{
 	
 	@Test
 	public void createBooking(){
+		
+		//This is class level log
+		//RestAssured.enableLoggingOfRequestAndResponseIfValidationFails();
 		
 		JSONObject booking = new JSONObject();
 		JSONObject bookingDates = new JSONObject();
@@ -26,16 +31,16 @@ public class PostRequest {
 		bookingDates.put("checkout", "2026-09-04");
 		
 			given()
-				.log().all()
+				//.log().all()
 				.contentType(ContentType.JSON)
 				.body(booking.toString())
 				.baseUri("https://restful-booker.herokuapp.com/booking")// .baseUri(uri)
 			.when()
 				.post()
 			.then()
-				.log().all() //.log.ifValidationFails()
+				//.log().all() //.log.ifValidationFails() // this is request level log
 				.statusCode(200)
-				.body("booking.totalprice",Matchers.equalTo(124));
+				.body("booking.totalprice",Matchers.equalTo(1243));
 				
 		
 	}
