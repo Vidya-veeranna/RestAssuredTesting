@@ -3,11 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="RestAssuredTesting.RestAssuredTesting.PostRequestFile">
+      <class name="RestAssuredTesting.RestAssuredTesting.putRequest">
         <methods>
-          <include name="postAPIWithFile"/>
+          <include name="putAPIWithFile"/>
+          <include name="setup"/>
         </methods>
-      </class> <!-- RestAssuredTesting.RestAssuredTesting.PostRequestFile -->
+      </class> <!-- RestAssuredTesting.RestAssuredTesting.putRequest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
