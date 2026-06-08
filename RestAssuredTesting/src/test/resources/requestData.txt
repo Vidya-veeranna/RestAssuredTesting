@@ -1,0 +1,11 @@
+{
+    "firstname": "Vidya",
+    "additionalneeds": "nothing",
+    "bookingdates": {
+        "checkin": "2026-09-03",
+        "checkout": "2026-09-04"
+    },
+    "totalprice": 124,
+    "depositpaid": false,
+    "lastname": "V"
+}
