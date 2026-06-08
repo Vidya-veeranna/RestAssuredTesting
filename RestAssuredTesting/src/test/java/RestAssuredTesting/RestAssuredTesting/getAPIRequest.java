@@ -8,7 +8,7 @@ import io.restassured.response.Response;
 
 import static io.restassured.RestAssured.*;
 
-public class GetRequest {
+public class getAPIRequest {
     
     @Test
     public void getBookingIds() {

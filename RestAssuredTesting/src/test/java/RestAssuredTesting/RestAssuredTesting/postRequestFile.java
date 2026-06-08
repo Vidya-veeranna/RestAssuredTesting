@@ -10,7 +10,7 @@ import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import utilities.FileNameConstants;
 
-public class PostRequestFile {
+public class postRequestFile {
 	
 	@Test
 	public void postAPIWithFile() throws IOException {

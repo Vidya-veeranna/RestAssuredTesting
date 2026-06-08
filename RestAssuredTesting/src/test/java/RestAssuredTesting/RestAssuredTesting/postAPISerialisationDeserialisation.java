@@ -17,7 +17,7 @@ import pojos.Booking;
 import pojos.Bookingdates;
 import utilities.FileNameConstants;
 
-public class PostAPISerialisationDeserialisation {
+public class postAPISerialisationDeserialisation {
 
 	@Test
 	public void serialsationDeserialisation() {

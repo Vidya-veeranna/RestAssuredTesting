@@ -11,5 +11,7 @@ public class FileNameConstants {
 	public final static String PUT_REQUEST_FILEPATH = BASE_PATH + "putApiJSON.txt";
 	
 	public final static String Token_REQUEST_FILEPATH = BASE_PATH + "TokenAuthData.txt";
+	
+	public final static String PATCH_REQUEST_FILEPATH = BASE_PATH + "patchRequestJSON.txt";
 
 }

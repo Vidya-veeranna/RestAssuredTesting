@@ -11,7 +11,7 @@ import io.restassured.response.Response;
 import net.minidev.json.JSONObject;
 import utilities.BaseTest;
 
-public class PostRequest extends BaseTest{
+public class postAPIRequest extends BaseTest{
 	
 	@Test
 	public void createBooking(){

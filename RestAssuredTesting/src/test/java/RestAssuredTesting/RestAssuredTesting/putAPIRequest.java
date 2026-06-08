@@ -16,7 +16,7 @@ import io.restassured.response.Response;
 import utilities.BaseTest;
 import utilities.FileNameConstants;
 
-public class putRequest extends BaseTest {
+public class putAPIRequest extends BaseTest {
 
 	@Test
 	public void putAPIWithFile() throws IOException {
